@@ -1,4 +1,4 @@
-# Pendientes del Juego
+### Pendientes del Juego
 
 * Inteligencia artificial Jugadores contrincantes
 	* Que los jugadores tiren en base a fichas mulas y mayores (defensiva)
